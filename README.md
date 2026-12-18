@@ -37,3 +37,5 @@ From the repository root:
 ```sh
 python3 -m unittest discover -s tests -t . -v
 ```
+Central Guardrails integration test.
+Central policy propagation verification.
